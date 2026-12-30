@@ -1,8 +1,9 @@
+import { env } from 'node:process'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/mirha-quran-academy/',
+  base: env.GITHUB_PAGES === 'true' ? '/mirha-quran-academy/' : '/',
   plugins: [react()],
 })
