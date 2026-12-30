@@ -55,6 +55,10 @@ a { color: inherit; }
 .eyebrow span { width:38px; height:1px; background:var(--gold-light); }
 .hero-content h1 { margin:0; max-width:680px; font-family:Georgia, serif; font-size:clamp(48px,5.7vw,82px); line-height:.99; letter-spacing:-3px; font-weight:500; }
 .hero-content h1 em { display:block; color:var(--gold-light); font-weight:400; }
+.hero-content h1.academy-name { font-size:clamp(42px,4.7vw,68px); line-height:1; letter-spacing:-2px; }
+.academy-name span { display:block; }
+.hero-content p.hero-motto { margin:18px 0 0; color:var(--gold-light); font:italic 24px/1.3 Georgia,serif; }
+.hero-motto em { font-weight:600; }
 .hero-content p { max-width:590px; color:rgba(255,255,255,.78); font-size:18px; line-height:1.75; margin:24px 0 32px; }
 .hero-buttons { display:flex; gap:12px; }
 .primary-btn, .secondary-btn { height:54px; border-radius:8px; padding:0 22px; display:inline-flex; align-items:center; justify-content:center; gap:10px; font-weight:750; border:1px solid transparent; }

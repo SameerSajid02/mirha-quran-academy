@@ -169,7 +169,8 @@ function App() {
         <div className="hero-orb orb-one" /><div className="hero-orb orb-two" />
         <div className="hero-content reveal">
           <div className="eyebrow"><span />Online Quran &amp; Tajweed Academy<span /></div>
-          <h1>Illuminate Your Heart Through the <em>Words of Allah</em></h1>
+          <h1 className="academy-name"><span>Mirha Quran</span><span>International</span><em>Academy</em></h1>
+          <p className="hero-motto">Illuminate Your Heart Through the <em>Words of Allah</em></p>
           <p>Learn the Quran with clarity, confidence and heartfelt guidance through personal online lessons for students of every age.</p>
           <div className="hero-buttons">
             <button className="primary-btn" onClick={() => goTo('contact')}>Start Your Quran Journey <Icon name="arrow" /></button>
